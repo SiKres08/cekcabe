@@ -1242,6 +1242,12 @@ body{
     color: #000000;
 }
 
+@media (max-width: 600px){
+    .modal-content{
+        margin: 0 30px;
+    }
+}
+
 .maaf{
     display: flex;
     flex-direction: column;
